@@ -11,6 +11,7 @@ public class controlador : MonoBehaviour
     {
         Debug.Log("PASSOU DE NIVEL");
         fim.SetActive(true);
+        Time.timeScale = 0;
     }
 
     public void acabou()
